@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "legacy": false,
-  "last_update": "2026-12-03T06:11:20+00:00",
+  "last_update": "2026-12-04T07:29:40+00:00",
   "coverage": "Bounded sample: up to 500 latest WHO DON notices, up to 250 country-year observations since 2023 per WHO GHO indicator, latest available cumulative WHO/OWID mpox observation per country.",
   "summary": {
     "report_count": 2313,
@@ -16,7 +16,7 @@
         "record_count": 500,
         "period_type": "publication",
         "period_start": "2022-07-28",
-        "period_end": "2026-11-24",
+        "period_end": "2026-12-03",
         "status": "success"
       },
       "who_gho": {
@@ -8189,26 +8189,6 @@
       "coordinate_type": "country_center"
     },
     {
-      "outbreak_id": "2019-DON207",
-      "disease": "Dengue fever",
-      "source": "who_don",
-      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON207",
-      "period_type": "publication",
-      "period_label": "2022-07-28",
-      "date_reported": "2022-07-28",
-      "country_iso3": null,
-      "location": "Not Specified",
-      "latitude": null,
-      "longitude": null,
-      "cases": null,
-      "deaths": null,
-      "description": "",
-      "legacy": false,
-      "news_evidence": [],
-      "country": "Not Specified",
-      "coordinate_type": null
-    },
-    {
       "outbreak_id": "2019-DON208",
       "disease": "Yellow Fever",
       "source": "who_don",
@@ -12803,6 +12783,26 @@
       "cases": null,
       "deaths": null,
       "description": "Since the publication of the previous Disease Outbreak News on 6 November 2026, additional confirmed cases and deaths have been reported in the Democratic Republic of the Congo. While some areas have seen a slight decline in cases, sustained, high-level transmission continues overall in the country. As of 17 November 2026, a total of 11 613 confirmed cases, including 5678 deaths (crude case fatality ratio: 48.9%), have been reported across 68 health zones in eight provinces, with active transmis",
+      "legacy": false,
+      "news_evidence": [],
+      "country": "Not Specified",
+      "coordinate_type": null
+    },
+    {
+      "outbreak_id": "2026-DON631",
+      "disease": "Arboviral diseases (chikungunya, dengue, Zika)",
+      "source": "who_don",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+      "period_type": "publication",
+      "period_label": "2026-12-03",
+      "date_reported": "2026-12-03",
+      "country_iso3": null,
+      "location": "Not Specified",
+      "latitude": null,
+      "longitude": null,
+      "cases": null,
+      "deaths": null,
+      "description": "Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been reported in several WHO Regions, including in previously unaffected areas. The expanded distribution of competent Aedes mosquito vectors is also creating conditions favourable for the spread of these diseases across a wider geographic area. In ",
       "legacy": false,
       "news_evidence": [],
       "country": "Not Specified",
