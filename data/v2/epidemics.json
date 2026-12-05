@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "legacy": false,
-  "last_update": "2026-12-04T20:17:37+00:00",
+  "last_update": "2026-12-05T05:56:33+00:00",
   "coverage": "Bounded sample: up to 500 latest WHO DON notices, up to 250 country-year observations since 2023 per WHO GHO indicator, latest available cumulative WHO/OWID mpox observation per country.",
   "summary": {
     "report_count": 2313,
@@ -16,7 +16,7 @@
         "record_count": 500,
         "period_type": "publication",
         "period_start": "2022-07-28",
-        "period_end": "2026-12-03",
+        "period_end": "2026-12-04",
         "status": "success"
       },
       "who_gho": {
@@ -8209,26 +8209,6 @@
       "coordinate_type": null
     },
     {
-      "outbreak_id": "2019-DON209",
-      "disease": "Ebola virus disease",
-      "source": "who_don",
-      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON209",
-      "period_type": "publication",
-      "period_label": "2022-07-28",
-      "date_reported": "2022-07-28",
-      "country_iso3": "COD",
-      "location": "Democratic Republic Of The Congo",
-      "latitude": -4.0,
-      "longitude": 21.8,
-      "cases": null,
-      "deaths": null,
-      "description": "",
-      "legacy": false,
-      "news_evidence": [],
-      "country": "Democratic Republic Of The Congo",
-      "coordinate_type": "country_center"
-    },
-    {
       "outbreak_id": "2019-DON256",
       "disease": "Listeriosis– Spain",
       "source": "who_don",
@@ -12803,6 +12783,26 @@
       "cases": null,
       "deaths": null,
       "description": "Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been reported in several WHO Regions, including in previously unaffected areas. The expanded distribution of competent Aedes mosquito vectors is also creating conditions favourable for the spread of these diseases across a wider geographic area. In ",
+      "legacy": false,
+      "news_evidence": [],
+      "country": "Not Specified",
+      "coordinate_type": null
+    },
+    {
+      "outbreak_id": "2026-DON632",
+      "disease": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "source": "who_don",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "period_type": "publication",
+      "period_label": "2026-12-04",
+      "date_reported": "2026-12-04",
+      "country_iso3": null,
+      "location": "Not Specified",
+      "latitude": null,
+      "longitude": null,
+      "cases": null,
+      "deaths": null,
+      "description": "Since the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and sustained, as insecurity continues to rise in areas experiencing the outbreak. As of 2 December 2026, 12 550 confirmed cases, including 6209 confirmed deaths (crude case fatality ratio: 49.5%) and 3512 recoveries, had been reported across 69",
       "legacy": false,
       "news_evidence": [],
       "country": "Not Specified",

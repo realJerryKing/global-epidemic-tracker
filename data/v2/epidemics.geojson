@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "last_update": "2026-12-04T20:17:37+00:00",
+  "last_update": "2026-12-05T05:56:33+00:00",
   "legacy": false,
   "features": [
     {
@@ -8835,37 +8835,6 @@
         "coordinates": [
           69.3,
           30.4
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "2019-DON209",
-      "properties": {
-        "outbreak_id": "2019-DON209",
-        "disease": "Ebola virus disease",
-        "source": "who_don",
-        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON209",
-        "period_type": "publication",
-        "period_label": "2022-07-28",
-        "date_reported": "2022-07-28",
-        "country_iso3": "COD",
-        "location": "Democratic Republic Of The Congo",
-        "latitude": -4.0,
-        "longitude": 21.8,
-        "cases": null,
-        "deaths": null,
-        "description": "",
-        "legacy": false,
-        "news_evidence": [],
-        "country": "Democratic Republic Of The Congo",
-        "coordinate_type": "country_center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.8,
-          -4.0
         ]
       }
     },
