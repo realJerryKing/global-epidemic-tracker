@@ -7297,29 +7297,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -66.6,
-          6.4
-        ]
-      },
-      "properties": {
-        "disease": "Yellow Fever",
-        "location": "Venezuela",
-        "country": "VEN",
-        "cases": 0,
-        "deaths": 0,
-        "cfr": 0.0,
-        "severity": "low",
-        "h2h": false,
-        "verified": false,
-        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON208",
-        "date": "2022-07-28"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0,
           0.0
         ]
