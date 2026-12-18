@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "last_update": "2026-12-18T11:57:52+00:00",
+  "last_update": "2026-12-18T17:30:11+00:00",
   "legacy": false,
   "features": [
     {
@@ -8784,68 +8784,6 @@
         "disease": "Ebola virus disease",
         "source": "who_don",
         "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON204",
-        "period_type": "publication",
-        "period_label": "2022-07-28",
-        "date_reported": "2022-07-28",
-        "country_iso3": "COD",
-        "location": "Democratic Republic Of The Congo",
-        "latitude": -4.0,
-        "longitude": 21.8,
-        "cases": null,
-        "deaths": null,
-        "description": "",
-        "legacy": false,
-        "news_evidence": [],
-        "country": "Democratic Republic Of The Congo",
-        "coordinate_type": "country_center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.8,
-          -4.0
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "2019-DON206",
-      "properties": {
-        "outbreak_id": "2019-DON206",
-        "disease": "Dengue fever",
-        "source": "who_don",
-        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON206",
-        "period_type": "publication",
-        "period_label": "2022-07-28",
-        "date_reported": "2022-07-28",
-        "country_iso3": "PAK",
-        "location": "Pakistan",
-        "latitude": 30.4,
-        "longitude": 69.3,
-        "cases": null,
-        "deaths": null,
-        "description": "",
-        "legacy": false,
-        "news_evidence": [],
-        "country": "Pakistan",
-        "coordinate_type": "country_center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          69.3,
-          30.4
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "2019-DON257",
-      "properties": {
-        "outbreak_id": "2019-DON257",
-        "disease": "Ebola virus disease",
-        "source": "who_don",
-        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON257",
         "period_type": "publication",
         "period_label": "2022-07-28",
         "date_reported": "2022-07-28",
