@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          104.2,
+          35.9
+        ]
+      },
+      "properties": {
+        "disease": "MERS",
+        "location": "China",
+        "country": "CHN",
+        "cases": 1,
+        "deaths": 1,
+        "cfr": 1.0,
+        "severity": "very_high",
+        "h2h": false,
+        "verified": false,
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON638",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           79.0,
           20.6
         ]
@@ -7297,29 +7320,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2,
-          46.2
-        ]
-      },
-      "properties": {
-        "disease": "Zika virus disease",
-        "location": "France",
-        "country": "FRA",
-        "cases": 0,
-        "deaths": 0,
-        "cfr": 0.0,
-        "severity": "low",
-        "h2h": false,
-        "verified": false,
-        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON201",
-        "date": "2022-07-28"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0,
           0.0
         ]
@@ -7379,7 +7379,7 @@
         "cfr": 0.0,
         "severity": "very_high",
         "h2h": false,
-        "verified": true,
+        "verified": false,
         "source_url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/measles",
         "date": "2025-12-31"
       }
@@ -7402,7 +7402,7 @@
         "cfr": 0.0,
         "severity": "very_high",
         "h2h": false,
-        "verified": true,
+        "verified": false,
         "source_url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/measles",
         "date": "2025-12-31"
       }

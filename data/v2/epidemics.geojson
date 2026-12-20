@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "last_update": "2026-12-20T11:37:24+00:00",
+  "last_update": "2026-12-20T16:47:53+00:00",
   "legacy": false,
   "features": [
     {
@@ -8685,37 +8685,6 @@
     },
     {
       "type": "Feature",
-      "id": "2019-DON201",
-      "properties": {
-        "outbreak_id": "2019-DON201",
-        "disease": "Zika virus disease",
-        "source": "who_don",
-        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON201",
-        "period_type": "publication",
-        "period_label": "2022-07-28",
-        "date_reported": "2022-07-28",
-        "country_iso3": "FRA",
-        "location": "France",
-        "latitude": 46.2,
-        "longitude": 2.2,
-        "cases": null,
-        "deaths": null,
-        "description": "",
-        "legacy": false,
-        "news_evidence": [],
-        "country": "France",
-        "coordinate_type": "country_center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.2,
-          46.2
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "2019-DON202",
       "properties": {
         "outbreak_id": "2019-DON202",
@@ -12338,6 +12307,37 @@
         "coordinates": [
           8.2,
           46.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2026-DON638",
+      "properties": {
+        "outbreak_id": "2026-DON638",
+        "disease": "Middle East respiratory syndrome (MERS)",
+        "source": "who_don",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+        "period_type": "publication",
+        "period_label": "2026-12-20",
+        "date_reported": "2026-12-20",
+        "country_iso3": "CHN",
+        "location": "China",
+        "latitude": 35.9,
+        "longitude": 104.2,
+        "cases": null,
+        "deaths": null,
+        "description": "On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi, Xinjiang, China. All three cases were over 50 years of age and had underlying medical conditions. None were health and care workers. Based on case investigations as of 18 December 2026, China has reported that none of the three ",
+        "legacy": false,
+        "news_evidence": [],
+        "country": "China",
+        "coordinate_type": "country_center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.2,
+          35.9
         ]
       }
     },
