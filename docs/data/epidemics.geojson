@@ -7150,7 +7150,7 @@
         "severity": "low",
         "h2h": false,
         "verified": false,
-        "source_url": "",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON183",
         "date": "2022-07-28"
       }
     },
@@ -7173,7 +7173,7 @@
         "severity": "low",
         "h2h": false,
         "verified": false,
-        "source_url": "",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON186",
         "date": "2022-07-28"
       }
     },
@@ -7196,7 +7196,7 @@
         "severity": "low",
         "h2h": false,
         "verified": false,
-        "source_url": "",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON256",
         "date": "2022-07-28"
       }
     },
@@ -7219,7 +7219,7 @@
         "severity": "low",
         "h2h": false,
         "verified": false,
-        "source_url": "",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON188",
         "date": "2022-07-28"
       }
     },
@@ -7242,7 +7242,7 @@
         "severity": "low",
         "h2h": false,
         "verified": false,
-        "source_url": "",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON190",
         "date": "2022-07-28"
       }
     },
@@ -7265,7 +7265,7 @@
         "severity": "low",
         "h2h": false,
         "verified": false,
-        "source_url": "",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON192",
         "date": "2022-07-28"
       }
     },
@@ -7288,7 +7288,7 @@
         "severity": "low",
         "h2h": false,
         "verified": false,
-        "source_url": "",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON195",
         "date": "2022-07-28"
       }
     },
@@ -7311,7 +7311,7 @@
         "severity": "low",
         "h2h": false,
         "verified": false,
-        "source_url": "",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2019-DON200",
         "date": "2022-07-28"
       }
     },
@@ -10300,7 +10300,7 @@
         "cfr": 0.0,
         "severity": "very_high",
         "h2h": false,
-        "verified": false,
+        "verified": true,
         "source_url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/mumps",
         "date": "2025-12-31"
       }
