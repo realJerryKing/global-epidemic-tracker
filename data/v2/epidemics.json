@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
   "legacy": false,
-  "last_update": "2026-12-30T23:15:35+00:00",
+  "last_update": "2026-12-31T04:57:07+00:00",
   "coverage": "Bounded sample: up to 500 latest WHO DON notices, up to 250 country-year observations since 2023 per WHO GHO indicator, latest available cumulative WHO/OWID mpox observation per country.",
   "summary": {
-    "report_count": 2313,
+    "report_count": 2311,
     "by_source": {
       "owid": 144,
-      "who_don": 500,
+      "who_don": 498,
       "who_gho": 1669
     },
     "sources": {
       "who_don": {
         "url": "https://www.who.int/api/news/diseaseoutbreaknews",
-        "record_count": 500,
+        "record_count": 498,
         "period_type": "publication",
         "period_start": "2022-07-28",
         "period_end": "2026-12-20",
@@ -8089,26 +8089,6 @@
       "coordinate_type": "country_center"
     },
     {
-      "outbreak_id": "2019-DON203",
-      "disease": "Ebola virus disease",
-      "source": "who_don",
-      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON203",
-      "period_type": "publication",
-      "period_label": "2022-07-28",
-      "date_reported": "2022-07-28",
-      "country_iso3": "COD",
-      "location": "Democratic Republic Of The Congo",
-      "latitude": -4.0,
-      "longitude": 21.8,
-      "cases": null,
-      "deaths": null,
-      "description": "",
-      "legacy": false,
-      "news_evidence": [],
-      "country": "Democratic Republic Of The Congo",
-      "coordinate_type": "country_center"
-    },
-    {
       "outbreak_id": "2019-DON256",
       "disease": "Listeriosis– Spain",
       "source": "who_don",
@@ -10843,26 +10823,6 @@
       "cases": null,
       "deaths": null,
       "description": "On 26 August 2024, the International Health Regulations (IHR) National Focal Point (NFP) for Ghana notified the World Health Organization (WHO) regarding the country's first reported human case of infection with a zoonotic (animal) influenza virus. Subsequent laboratory tests confirmed the presence of the avian influenza A(H9N2) virus. According to epidemiological investigations, the patient, under five years old, had no known history of exposure to poultry or any sick person with similar sympto",
-      "legacy": false,
-      "news_evidence": [],
-      "country": "Not Specified",
-      "coordinate_type": null
-    },
-    {
-      "outbreak_id": "2024-DON536",
-      "disease": "Middle East respiratory syndrome coronavirus",
-      "source": "who_don",
-      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON536",
-      "period_type": "publication",
-      "period_label": "2024-10-02",
-      "date_reported": "2024-10-02",
-      "country_iso3": null,
-      "location": "Not Specified",
-      "latitude": null,
-      "longitude": null,
-      "cases": null,
-      "deaths": null,
-      "description": "The World Health Organization (WHO) was notified of one human case of Middle East respiratory syndrome coronavirus (MERS-CoV) on 5 September 2024, by the Ministry of Health of the Kingdom of Saudi Arabia (KSA). The case is a male from the Eastern Region of KSA aged between 50-55 years, with underlying health conditions. He had no history of contact with camels and was not a health worker. The follow-up of close contacts has been completed, and no secondary cases have been detected. Since the beg",
       "legacy": false,
       "news_evidence": [],
       "country": "Not Specified",
