@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "last_update": "2026-12-31T04:57:07+00:00",
+  "last_update": "2026-12-31T13:52:37+00:00",
   "legacy": false,
   "features": [
     {
@@ -12297,6 +12297,37 @@
         "cases": null,
         "deaths": null,
         "description": "On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi, Xinjiang, China. All three cases were over 50 years of age and had underlying medical conditions. None were health and care workers. Based on case investigations as of 18 December 2026, China has reported that none of the three ",
+        "legacy": false,
+        "news_evidence": [],
+        "country": "China",
+        "coordinate_type": "country_center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.2,
+          35.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2026-DON639",
+      "properties": {
+        "outbreak_id": "2026-DON639",
+        "disease": "Middle East respiratory syndrome (MERS)",
+        "source": "who_don",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
+        "period_type": "publication",
+        "period_label": "2026-12-31",
+        "date_reported": "2026-12-31",
+        "country_iso3": "CHN",
+        "location": "China",
+        "latitude": 35.9,
+        "longitude": 104.2,
+        "cases": null,
+        "deaths": null,
+        "description": "Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and exposure information on the three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, reported in Urumqi, Xinjiang China. According to information provided by national authorities as of 23 December, none of",
         "legacy": false,
         "news_evidence": [],
         "country": "China",

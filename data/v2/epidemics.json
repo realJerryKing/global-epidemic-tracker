@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
   "legacy": false,
-  "last_update": "2026-12-31T04:57:07+00:00",
+  "last_update": "2026-12-31T13:52:37+00:00",
   "coverage": "Bounded sample: up to 500 latest WHO DON notices, up to 250 country-year observations since 2023 per WHO GHO indicator, latest available cumulative WHO/OWID mpox observation per country.",
   "summary": {
-    "report_count": 2311,
+    "report_count": 2313,
     "by_source": {
       "owid": 144,
-      "who_don": 498,
+      "who_don": 500,
       "who_gho": 1669
     },
     "sources": {
       "who_don": {
         "url": "https://www.who.int/api/news/diseaseoutbreaknews",
-        "record_count": 498,
+        "record_count": 500,
         "period_type": "publication",
         "period_start": "2022-07-28",
-        "period_end": "2026-12-20",
+        "period_end": "2026-12-31",
         "status": "success"
       },
       "who_gho": {
@@ -10829,6 +10829,26 @@
       "coordinate_type": null
     },
     {
+      "outbreak_id": "2024-DON536",
+      "disease": "Middle East respiratory syndrome coronavirus",
+      "source": "who_don",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON536",
+      "period_type": "publication",
+      "period_label": "2024-10-02",
+      "date_reported": "2024-10-02",
+      "country_iso3": null,
+      "location": "Not Specified",
+      "latitude": null,
+      "longitude": null,
+      "cases": null,
+      "deaths": null,
+      "description": "The World Health Organization (WHO) was notified of one human case of Middle East respiratory syndrome coronavirus (MERS-CoV) on 5 September 2024, by the Ministry of Health of the Kingdom of Saudi Arabia (KSA). The case is a male from the Eastern Region of KSA aged between 50-55 years, with underlying health conditions. He had no history of contact with camels and was not a health worker. The follow-up of close contacts has been completed, and no secondary cases have been detected. Since the beg",
+      "legacy": false,
+      "news_evidence": [],
+      "country": "Not Specified",
+      "coordinate_type": null
+    },
+    {
       "outbreak_id": "2024-DON537",
       "disease": "Marburg virus disease– The Republic of Rwanda",
       "source": "who_don",
@@ -12763,6 +12783,26 @@
       "cases": null,
       "deaths": null,
       "description": "On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi, Xinjiang, China. All three cases were over 50 years of age and had underlying medical conditions. None were health and care workers. Based on case investigations as of 18 December 2026, China has reported that none of the three ",
+      "legacy": false,
+      "news_evidence": [],
+      "country": "China",
+      "coordinate_type": "country_center"
+    },
+    {
+      "outbreak_id": "2026-DON639",
+      "disease": "Middle East respiratory syndrome (MERS)",
+      "source": "who_don",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
+      "period_type": "publication",
+      "period_label": "2026-12-31",
+      "date_reported": "2026-12-31",
+      "country_iso3": "CHN",
+      "location": "China",
+      "latitude": 35.9,
+      "longitude": 104.2,
+      "cases": null,
+      "deaths": null,
+      "description": "Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and exposure information on the three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, reported in Urumqi, Xinjiang China. According to information provided by national authorities as of 23 December, none of",
       "legacy": false,
       "news_evidence": [],
       "country": "China",

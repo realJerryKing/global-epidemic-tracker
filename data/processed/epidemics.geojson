@@ -20,8 +20,8 @@
         "severity": "very_high",
         "h2h": false,
         "verified": false,
-        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON638",
-        "date": "2026-12-20"
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON639",
+        "date": "2026-12-31"
       }
     },
     {
@@ -1862,6 +1862,29 @@
         "verified": false,
         "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON538",
         "date": "2024-10-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "disease": "MERS",
+        "location": "Multi-country",
+        "country": "MUL",
+        "cases": 4,
+        "deaths": 4,
+        "cfr": 1.0,
+        "severity": "very_high",
+        "h2h": false,
+        "verified": false,
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON536",
+        "date": "2024-10-02"
       }
     },
     {
